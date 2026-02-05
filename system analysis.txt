@@ -1,0 +1,90 @@
+												Smart Group Chat Platform ( MVP )
+
+
+OverView :
+
+Smart group chat application is commnucation application design to facilitate commnucation and collabrations among  universty students , it include features like universty email authintcation to prevent any suspecion users
+
+course specifec group chats and real time messages 
+
+
+
+problem statemt :
+
+
+the problem with the current communication platforms such as whatsapp , telegeram is they made for general porpses commnucation.
+
+
+first issue :
+
+these platforms often studens faces scammers  pretend that they are uni adminstrators and asks for credenintals. 
+
+spaming ads.
+
+or scaming students for assigment helping or any tasks and charge them.
+
+
+second issue is : 
+
+student strugle to find there course specific group and this procces might take days weeks to find them. 
+
+
+
+solution statement :
+
+a system the prevent unauthrized users and make sure all the users and university students and steamline the proccess of finding the course spcefic group chat.
+
+
+functional requirments :
+
+- system have log in 
+
+- system have authintecation 
+
+- system get the users details 
+
+- system can display the uses group chats
+
+- system allow the user to send message and riceive message 
+
+
+non-functional requriments :
+
+- the system will be secure from non authirized user
+
+- the system will be easy to use
+
+- the system reliable 
+
+- the system maitanable
+
+- the system scalable ( adding roles users in the and other services in the future )
+
+
+System Users :
+
+students ( later teachers , admind .. etc )
+
+
+use cases :
+
+- user can log in with his university email and password
+
+- the system call the unversity endpoint to fetch data based on the credenantiols 
+
+- the user move to the home page if auth complete
+
+- the users sees hgis groups chat
+
+- the user can send resive messages 
+
+
+
+
+system flow
+
+
+user login -> verfied -> sees his groups -> start messaging
+
+
+

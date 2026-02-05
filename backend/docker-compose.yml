@@ -1,0 +1,15 @@
+services:
+  db:
+    image: mysql:8.0 # Use a specific version, e.g., mysql:8.0
+    container_name: mysql_container
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: secret # IMPORTANT: Change this password
+      MYSQL_DATABASE: SmartGroupChatDB
+    ports:
+      - '3306:3306' # Maps container port 3306 to host port 3306
+    volumes:
+      - mysql_data:/var/lib/mysql # Persists data across container restarts
+
+volumes:
+  mysql_data: # Defines the named volume
